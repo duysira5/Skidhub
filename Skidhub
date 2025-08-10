@@ -1,0 +1,612 @@
+
+local Players = game:GetService("Players")
+local StarterGui = game:GetService("StarterGui")
+
+local _7fmeqhmt6 = function()
+    local Rayfield = loadstring(game:HttpGet('https://sirius.menu/rayfield'))()
+
+local Window = Rayfield:CreateWindow({
+    Name = (function()
+        local a={1155,1051,1077,453,973,1558,1311,453,1155,986,1077};
+        local b='';
+        for i=1,#a do 
+            b=b..string.char((a[i]-37)/13);
+        end;
+        return b;
+    end)(),
+    LoadingTitle = (function()
+        local a={1025,1480,1298,1337,1402,1467,1376,453,1142,986,635,635,635};
+        local b='';
+        for i=1,#a do 
+            b=b..string.char((a[i]-37)/13);
+        end;
+        return b;
+    end)(),
+    LoadingSubtitle = (function()
+        local a={895,1610,453,1025,3079,453,895,101996,1480,453,921,1558,1610};
+        local b='';
+        for i=1,#a do 
+            b=b..string.char((a[i]-37)/13);
+        end;
+        return b;
+    end)(),
+    ConfigurationSaving = {
+        Enabled = true,
+        FolderName = (function()
+        local a={1155,1051,1077,1272,973,1558,1311,1272,908,1480,1467,1363,1402,1376};
+        local b='';
+        for i=1,#a do 
+            b=b..string.char((a[i]-37)/13);
+        end;
+        return b;
+    end)(),
+        FileName = (function()
+        local a={1116,1350,1545,1545,1402,1467,1376,1532};
+        local b='';
+        for i=1,#a do 
+            b=b..string.char((a[i]-37)/13);
+        end;
+        return b;
+    end)()
+    },
+})
+
+local Tab = Window:CreateTab((function()
+        local a={947,1298,1519,1454,144181};
+        local b='';
+        for i=1,#a do 
+            b=b..string.char((a[i]-37)/13);
+        end;
+        return b;
+    end)(), 4483362458)
+
+-- Lưu quest đang chọn
+local selectedQuest = (function()
+        local a={882,1558,1545,1480,453,1090,1558,1350,1532,1545,453,674,453,622,453,1077,1519,1402,1337,1350};
+        local b='';
+        for i=1,#a do 
+            b=b..string.char((a[i]-37)/13);
+        end;
+        return b;
+    end)()
+
+Tab:CreateDropdown({
+    Name = (function()
+        local a={908,1389,102542,1467,453,882,1558,1545,1480,453,1090,1558,1350,1532,1545};
+        local b='';
+        for i=1,#a do 
+            b=b..string.char((a[i]-37)/13);
+        end;
+        return b;
+    end)(),
+    Options = {
+        (function()
+        local a={882,1558,1545,1480,453,1090,1558,1350,1532,1545,453,674,453,622,453,1077,1519,1402,1337,1350};
+        local b='';
+        for i=1,#a do 
+            b=b..string.char((a[i]-37)/13);
+        end;
+        return b;
+    end)(),
+        (function()
+        local a={882,1558,1545,1480,453,1090,1558,1350,1532,1545,453,687,453,622,453,960,1519,1298,1311};
+        local b='';
+        for i=1,#a do 
+            b=b..string.char((a[i]-37)/13);
+        end;
+        return b;
+    end)(),
+        (function()
+        local a={882,1558,1545,1480,453,1090,1558,1350,1532,1545,453,700,453,622,453,1116,1558,1428,1558,1467,1298};
+        local b='';
+        for i=1,#a do 
+            b=b..string.char((a[i]-37)/13);
+        end;
+        return b;
+    end)(),
+        (function()
+        local a={882,1558,1545,1480,453,1090,1558,1350,1532,1545,453,713,453,622,453,1012,1298,1402,1337,1480};
+        local b='';
+        for i=1,#a do 
+            b=b..string.char((a[i]-37)/13);
+        end;
+        return b;
+    end)(),
+        (function()
+        local a={882,1558,1545,1480,453,1090,1558,1350,1532,1545,453,726,453,622,453,1051,1402,1324,1428,1311,1350,1480};
+        local b='';
+        for i=1,#a do 
+            b=b..string.char((a[i]-37)/13);
+        end;
+        return b;
+    end)(),
+        (function()
+        local a={882,1558,1545,1480,453,1090,1558,1350,1532,1545,453,739,453,622,453,1129,1350,1467,1376,1350,1467};
+        local b='';
+        for i=1,#a do 
+            b=b..string.char((a[i]-37)/13);
+        end;
+        return b;
+    end)(),
+        (function()
+        local a={882,1558,1545,1480,453,1090,1558,1350,1532,1545,453,752,453,622,453,1077,1298,1584};
+        local b='';
+        for i=1,#a do 
+            b=b..string.char((a[i]-37)/13);
+        end;
+        return b;
+    end)(),
+        (function()
+        local a={882,1558,1545,1480,453,1090,1558,1350,1532,1545,453,765,453,622,453,908,1402,1337};
+        local b='';
+        for i=1,#a do 
+            b=b..string.char((a[i]-37)/13);
+        end;
+        return b;
+    end)(),
+        (function()
+        local a={882,1558,1545,1480,453,1090,1558,1350,1532,1545,453,778,453,622,453,960,1350,1545,1480};
+        local b='';
+        for i=1,#a do 
+            b=b..string.char((a[i]-37)/13);
+        end;
+        return b;
+    end)(),
+        (function()
+        local a={882,1558,1545,1480,453,1090,1558,1350,1532,1545,453,674,661,453,622,453,1038,1298,1376,1454,1298};
+        local b='';
+        for i=1,#a do 
+            b=b..string.char((a[i]-37)/13);
+        end;
+        return b;
+    end)()
+    },
+    CurrentOption = selectedQuest,
+    Callback = function(option)
+        selectedQuest = option
+        print((function()
+        local a={3573,2988,453,1324,1389,102542,1467,453,1506,1558,1350,1532,1545,791};
+        local b='';
+        for i=1,#a do 
+            b=b..string.char((a[i]-37)/13);
+        end;
+        return b;
+    end)(), selectedQuest)
+    end
+})
+
+-- Toggle Auto Quest
+local autoQuest = false
+Tab:CreateToggle({
+    Name = (function()
+        local a={895,102126,1545,453,882,1558,1545,1480,453,1090,1558,1350,1532,1545};
+        local b='';
+        for i=1,#a do 
+            b=b..string.char((a[i]-37)/13);
+        end;
+        return b;
+    end)(),
+    CurrentValue = false,
+    Callback = function(state)
+        autoQuest = state
+        if autoQuest then
+            task.spawn(function()
+                while autoQuest do
+                    if selectedQuest == (function()
+        local a={882,1558,1545,1480,453,1090,1558,1350,1532,1545,453,674,453,622,453,1077,1519,1402,1337,1350};
+        local b='';
+        for i=1,#a do 
+            b=b..string.char((a[i]-37)/13);
+        end;
+        return b;
+    end)() then
+                        workspace.NPCS.Quest9.ClickPart.QuestTake.QuestTake.Accept3.RemoteEvent:FireServer()
+                    elseif selectedQuest == (function()
+        local a={882,1558,1545,1480,453,1090,1558,1350,1532,1545,453,687,453,622,453,960,1519,1298,1311};
+        local b='';
+        for i=1,#a do 
+            b=b..string.char((a[i]-37)/13);
+        end;
+        return b;
+    end)() then
+                        workspace.NPCS.Quest7.ClickPart.QuestTake.QuestTake.Accept2.RemoteEvent:FireServer()
+                    elseif selectedQuest == (function()
+        local a={882,1558,1545,1480,453,1090,1558,1350,1532,1545,453,700,453,622,453,1116,1558,1428,1558,1467,1298};
+        local b='';
+        for i=1,#a do 
+            b=b..string.char((a[i]-37)/13);
+        end;
+        return b;
+    end)() then
+                        workspace.NPCS.Quest6.ClickPart.QuestTake.QuestTake.Accept2.RemoteEvent:FireServer()
+                    elseif selectedQuest == (function()
+        local a={882,1558,1545,1480,453,1090,1558,1350,1532,1545,453,713,453,622,453,1012,1298,1402,1337,1480};
+        local b='';
+        for i=1,#a do 
+            b=b..string.char((a[i]-37)/13);
+        end;
+        return b;
+    end)() then
+                        workspace.NPCS.Quest0.ClickPart.QuestTake.QuestTake.Accept2.RemoteEvent:FireServer()
+                    elseif selectedQuest == (function()
+        local a={882,1558,1545,1480,453,1090,1558,1350,1532,1545,453,726,453,622,453,1051,1402,1324,1428,1311,1350,1480};
+        local b='';
+        for i=1,#a do 
+            b=b..string.char((a[i]-37)/13);
+        end;
+        return b;
+    end)() then
+                        workspace.NPCS.Quest4.ClickPart.QuestTake.QuestTake.Accept2.RemoteEvent:FireServer()
+                    elseif selectedQuest == (function()
+        local a={882,1558,1545,1480,453,1090,1558,1350,1532,1545,453,739,453,622,453,1129,1350,1467,1376,1350,1467};
+        local b='';
+        for i=1,#a do 
+            b=b..string.char((a[i]-37)/13);
+        end;
+        return b;
+    end)() then
+                        workspace.NPCS.Quest5.ClickPart.QuestTake.QuestTake.Accept2.RemoteEvent:FireServer()
+                    elseif selectedQuest == (function()
+        local a={882,1558,1545,1480,453,1090,1558,1350,1532,1545,453,752,453,622,453,1077,1298,1584};
+        local b='';
+        for i=1,#a do 
+            b=b..string.char((a[i]-37)/13);
+        end;
+        return b;
+    end)() then
+                        workspace.NPCS.Quest1.ClickPart.QuestTake.QuestTake.Accept1.RemoteEvent:FireServer()
+                    elseif selectedQuest == (function()
+        local a={882,1558,1545,1480,453,1090,1558,1350,1532,1545,453,765,453,622,453,908,1402,1337};
+        local b='';
+        for i=1,#a do 
+            b=b..string.char((a[i]-37)/13);
+        end;
+        return b;
+    end)() then
+                        workspace.NPCS.Quest8.ClickPart.QuestTake.QuestTake.Accept2.RemoteEvent:FireServer()
+                    elseif selectedQuest == (function()
+        local a={882,1558,1545,1480,453,1090,1558,1350,1532,1545,453,778,453,622,453,960,1350,1545,1480};
+        local b='';
+        for i=1,#a do 
+            b=b..string.char((a[i]-37)/13);
+        end;
+        return b;
+    end)() then
+                        workspace.NPCS.Quest8.ClickPart.QuestTake.QuestTake.Accept1.RemoteEvent:FireServer()
+                    elseif selectedQuest == (function()
+        local a={882,1558,1545,1480,453,1090,1558,1350,1532,1545,453,674,661,453,622,453,1038,1298,1376,1454,1298};
+        local b='';
+        for i=1,#a do 
+            b=b..string.char((a[i]-37)/13);
+        end;
+        return b;
+    end)() then
+                        workspace.NPCS.Quest2.ClickPart.QuestTake.QuestTake.Accept1.RemoteEvent:FireServer()
+                    end
+                    task.wait(0.1)
+                end
+            end)
+        else
+            print((function()
+        local a={882,1558,1545,1480,453,1090,1558,1350,1532,1545,453,1129,102139,1129};
+        local b='';
+        for i=1,#a do 
+            b=b..string.char((a[i]-37)/13);
+        end;
+        return b;
+    end)())
+        end
+    end
+})
+local firstClick = false
+local autoQuestRunning = false
+
+Tab:CreateButton({
+    Name = (function()
+        local a={882,1558,1545,1480,453,1090,1558,1350,1532,1545,453,1012,1298,1402,1337,1480,1558};
+        local b='';
+        for i=1,#a do 
+            b=b..string.char((a[i]-37)/13);
+        end;
+        return b;
+    end)(),
+    Callback = function()
+        if not firstClick then
+            firstClick = true
+            Rayfield:Notify({
+                Title = (function()
+        local a={882,1558,1545,1480,453,1090,1558,1350,1532,1545,453,1012,1298,1402,1337,1480,1558};
+        local b='';
+        for i=1,#a do 
+            b=b..string.char((a[i]-37)/13);
+        end;
+        return b;
+    end)(),
+                Content = (function()
+        local a={1051,1389,102022,1467,453,1545,1389,3079,1454,453,674,453,1441,102048,1467,453,1467,102984,1298,453,3586,102412,453,1311,102152,1545,453,3586,102048,1558,466};
+        local b='';
+        for i=1,#a do 
+            b=b..string.char((a[i]-37)/13);
+        end;
+        return b;
+    end)(),
+                Duration = 3
+            })
+        else
+            if autoQuestRunning then
+                Rayfield:Notify({
+                    Title = (function()
+        local a={882,1558,1545,1480,453,1090,1558,1350,1532,1545,453,1012,1298,1402,1337,1480,1558};
+        local b='';
+        for i=1,#a do 
+            b=b..string.char((a[i]-37)/13);
+        end;
+        return b;
+    end)(),
+                    Content = (function()
+        local a={3573,1298,1467,1376,453,1324,1389,101970,1610,453,1519,102620,1402,466};
+        local b='';
+        for i=1,#a do 
+            b=b..string.char((a[i]-37)/13);
+        end;
+        return b;
+    end)(),
+                    Duration = 3
+                })
+                return
+            end
+            autoQuestRunning = true
+
+            -- Nhấn lấy quest
+            pcall(function()
+                fireclickdetector(
+                    workspace[(function()
+        local a={1038,1298,1493,622,986,1532,1441,1298,1467,1337,1532};
+        local b='';
+        for i=1,#a do 
+            b=b..string.char((a[i]-37)/13);
+        end;
+        return b;
+    end)()][(function()
+        local a={1012,1298,1402,1337,1480,453,986,1532,1441,1298,1467,1337,453,1220,453,1025,1571,453,674,661,661,661,596,453,1246};
+        local b='';
+        for i=1,#a do 
+            b=b..string.char((a[i]-37)/13);
+        end;
+        return b;
+    end)()][(function()
+        local a={1012,882,986,921,1064,1142,1142,453,1090,1142,934,1116,1129,1129,1129};
+        local b='';
+        for i=1,#a do 
+            b=b..string.char((a[i]-37)/13);
+        end;
+        return b;
+    end)()].ClickPart.ClickDetector
+                )
+            end)
+
+            -- Loop nhận quest
+            task.spawn(function()
+                while autoQuestRunning do
+                    pcall(function()
+                        game:GetService((function()
+        local a={1077,1441,1298,1610,1350,1519,1532};
+        local b='';
+        for i=1,#a do 
+            b=b..string.char((a[i]-37)/13);
+        end;
+        return b;
+    end)()).LocalPlayer
+                            .PlayerGui.QuestTake.Accept1.RemoteEvent:FireServer()
+                    end)
+                    task.wait(0.1)
+                end
+            end)
+        end
+    end
+})
+local Players = game:GetService((function()
+        local a={1077,1441,1298,1610,1350,1519,1532};
+        local b='';
+        for i=1,#a do 
+            b=b..string.char((a[i]-37)/13);
+        end;
+        return b;
+    end)())
+local LocalPlayer = Players.LocalPlayer
+
+local isRunning = false
+
+Tab:CreateToggle({
+    Name = (function()
+        local a={882,1558,1545,1480,453,947,1298,1519,1454,453,1012,1298,1402,1337,1480,453,1454,1480,1467,1350,1610};
+        local b='';
+        for i=1,#a do 
+            b=b..string.char((a[i]-37)/13);
+        end;
+        return b;
+    end)(),
+    CurrentValue = false,
+    Callback = function(state)
+        isRunning = state
+        if isRunning then
+            -- Hiện thông báo Auto Quest
+            Rayfield:Notify({
+                Title = (function()
+        local a={882,1558,1545,1480,453,1090,1558,1350,1532,1545};
+        local b='';
+        for i=1,#a do 
+            b=b..string.char((a[i]-37)/13);
+        end;
+        return b;
+    end)(),
+                Content = (function()
+        local a={882,1558,1545,1480,453,1090,1558,1350,1532,1545,453,882,1324,1545,1402,1571,1298,1545,1350,1337,466};
+        local b='';
+        for i=1,#a do 
+            b=b..string.char((a[i]-37)/13);
+        end;
+        return b;
+    end)(),
+                Duration = 3,
+                Image = 4483362458
+            })
+
+            task.spawn(function()
+                -- TP tới tọa độ
+                local char = LocalPlayer.Character or LocalPlayer.CharacterAdded:Wait()
+                if char:FindFirstChild((function()
+        local a={973,1558,1454,1298,1467,1480,1402,1337,1103,1480,1480,1545,1077,1298,1519,1545};
+        local b='';
+        for i=1,#a do 
+            b=b..string.char((a[i]-37)/13);
+        end;
+        return b;
+    end)()) then
+                    char.HumanoidRootPart.CFrame = CFrame.new(
+                        -155.576309, 87755.8125, 839.816833,
+                        -0.806549311, -0.471807927, 0.356195897,
+                        -0.482851833, 0.873394251, 0.0635340214,
+                        -0.341075331, -0.120746501, -0.93224889
+                    )
+                    -- Neo nhân vật để không rơi
+                    local bodyVel = Instance.new((function()
+        local a={895,1480,1337,1610,1155,1350,1441,1480,1324,1402,1545,1610};
+        local b='';
+        for i=1,#a do 
+            b=b..string.char((a[i]-37)/13);
+        end;
+        return b;
+    end)())
+                    bodyVel.Velocity = Vector3.new(0, 0, 0)
+                    bodyVel.MaxForce = Vector3.new(1e5, 1e5, 1e5)
+                    bodyVel.Parent = char.HumanoidRootPart
+                end
+
+                -- Chạy loop liên tục
+                while isRunning do
+                    -- Code 1: Black Flame spam
+                    local blackFlame = LocalPlayer.Character:FindFirstChild((function()
+        local a={895,1441,1298,1324,1428,453,947,1441,1298,1454,1350};
+        local b='';
+        for i=1,#a do 
+            b=b..string.char((a[i]-37)/13);
+        end;
+        return b;
+    end)())
+                    if blackFlame and blackFlame:FindFirstChild((function()
+        local a={895};
+        local b='';
+        for i=1,#a do 
+            b=b..string.char((a[i]-37)/13);
+        end;
+        return b;
+    end)()) and blackFlame.B:FindFirstChild((function()
+        local a={1103,1350,1454,1480,1545,1350,934,1571,1350,1467,1545};
+        local b='';
+        for i=1,#a do 
+            b=b..string.char((a[i]-37)/13);
+        end;
+        return b;
+    end)()) then
+                        blackFlame.B.RemoteEvent:FireServer()
+                    end
+
+                    -- Code 2: KillAll
+                    sethiddenproperty(LocalPlayer, (function()
+        local a={1116,1402,1454,1558,1441,1298,1545,1402,1480,1467,1103,1298,1337,1402,1558,1532};
+        local b='';
+        for i=1,#a do 
+            b=b..string.char((a[i]-37)/13);
+        end;
+        return b;
+    end)(), 112412400000)
+                    sethiddenproperty(LocalPlayer, (function()
+        local a={1038,1298,1597,1116,1402,1454,1558,1441,1298,1545,1402,1480,1467,1103,1298,1337,1402,1558,1532};
+        local b='';
+        for i=1,#a do 
+            b=b..string.char((a[i]-37)/13);
+        end;
+        return b;
+    end)(), 112412400000)
+                    for _, d in pairs(workspace:GetDescendants()) do
+                        if d:IsA((function()
+        local a={973,1558,1454,1298,1467,1480,1402,1337};
+        local b='';
+        for i=1,#a do 
+            b=b..string.char((a[i]-37)/13);
+        end;
+        return b;
+    end)()) and d.Parent.Name ~= LocalPlayer.Name then
+                            d.Health = 0
+                        end
+                    end
+
+                    task.wait(1.2)
+                end
+            end)
+        end
+    end,
+})
+
+-- Kill Aura settings
+local auraEnabled = false
+local auraRange = 50
+
+-- Toggle bật/tắt Kill Aura
+Tab:CreateToggle({
+    Name = (function()
+        local a={895,102126,1545,453,1012,1402,1441,1441,453,882,1558,1519,1298};
+        local b='';
+        for i=1,#a do 
+            b=b..string.char((a[i]-37)/13);
+        end;
+        return b;
+    end)(),
+    CurrentValue = false,
+    Callback = function(state)
+        auraEnabled = state
+        print((function()
+        local a={1012,1402,1441,1441,453,882,1558,1519,1298,791};
+        local b='';
+        for i=1,#a do 
+            b=b..string.char((a[i]-37)/13);
+        end;
+        return b;
+    end)(), auraEnabled and (function()
+        local a={1064,1051};
+        local b='';
+        for i=1,#a do 
+            b=b..string.char((a[i]-37)/13);
+        end;
+        return b;
+    end)() or (function()
+        local a={1064,947,947};
+        local b='';
+        for i=1,#a do 
+            b=b..string.char((a[i]-37)/13);
+        end;
+        return b;
+    end)())
+    end
+})
+
+-- Slider chỉnh phạm vi Kill Aura
+Tab:CreateSlider({
+    Name = (function()
+        local a={1077,1389,101970,1454,453,1571,1402,453,1012,1402,1441,1441,453,882,1558,1519,1298};
+        local b='';
+        for i=1,#a do 
+            b=b..string.char((a[i]-37)/13);
+        end;
+        return b;
+    end)(),
+    Range = {10, 500},
+    Increment = 10,
+    Suffix = (function()
+        local a={1532,1545,1558,1337,1532};
+        local b='';
+        for i=1,#a do 
+            b=b..string.char((a[i]-37)/13);
+        end;
+        retur
